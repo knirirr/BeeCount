@@ -8,7 +8,7 @@ android {
         minSdkVersion 21
         compileSdkVersion 35
         targetSdkVersion 35
-        versionCode 139
+        versionCode 140
     }
     compileOptions {
         sourceCompatibility = 1.8
